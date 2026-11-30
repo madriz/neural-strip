@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "date_display": "November 29, 2026",
+      "headline": "ChatGPT Boosted Consultants' Scores, Not Their Knowledge",
+      "setup": "Your scores are outstanding.",
+      "punchline": "Excellent. Now explain it to me without the laptop.",
+      "caption": "A consultant's test scores rise with help from a chatbot. Whether any of that knowledge stays with him once the laptop closes is a separate question.",
+      "source_url": "https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A bright office with a glass conference table. A tidily dressed consultant in a grey suit stands beside the table, holding a closed-lidded laptop against his chest with the screen angled toward himself, his eyes shifting sideways. Across from him, a middle-aged manager in a cardigan holds a clipboard at chest height, smiling pleasantly, looking down at a score sheet with the number \"98\" in large figures. A potted plant sits in the corner by a window.",
+      "image": "/images/2026-11-29.jpg",
+      "image_url": "/images/2026-11-29.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-11-25",
       "date": "2026-11-25",
       "date_display": "November 25, 2026",
