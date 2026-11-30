@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "date_display": "November 30, 2026",
+      "headline": "Whatever you do with AI, don't use it to secretly record your dates",
+      "setup": "Woman: \"Do you ever just stop and listen to what I'm saying?\"",
+      "punchline": "Man, without looking away from the bread basket: \"Constantly. The transcript helps me improve my follow-up questions.\"",
+      "caption": "Some people bring flowers on a first date. Others bring a model that grades their follow-up questions.",
+      "source_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A dimly lit upscale restaurant table with a single lit candle and two wine glasses. A woman in a green dress leans forward mid-sentence, one hand resting on her glass, with a puzzled, slightly wary expression. Across from her sits a man in a navy blazer, leaning back in his chair with a satisfied half-smile and an earpiece in one ear. A smartphone is propped up against a bread basket on the table, its lens angled toward the woman. In the background, a waiter pauses beside another table holding a plate.",
+      "image": "/images/2026-11-30.jpg",
+      "image_url": "/images/2026-11-30.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-11-29",
       "date": "2026-11-29",
       "date_display": "November 29, 2026",
