@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "date_display": "December 1, 2026",
+      "headline": "Linus Torvalds loses it over a 41,000-line Linux kernel 'fix' – then merges it anyway",
+      "setup": "\"Tell your AI companion to get its act together.\"",
+      "punchline": "\"Merged. All 41,000 lines.\"",
+      "caption": "A kernel maintainer demanded a cleaner patch and received a larger one. He merged it before the coffee went cold.",
+      "source_url": "https://www.zdnet.com/innovation/linus-torvalds-ai-code-rant-linux-kernel/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A cramped office at night. A weary, gray-bearded middle-aged man in a cardigan sits at a desk, glaring over his shoulder at a small glowing speaker with a ring of light on the desk beside him. A monitor in front of him shows rows of green code text. A stack of printed paper rises taller than his head on the floor beside the desk. A coffee mug sits near the keyboard.",
+      "image": "/images/2026-12-01.jpg",
+      "image_url": "/images/2026-12-01.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-11-30",
       "date": "2026-11-30",
       "date_display": "November 30, 2026",
