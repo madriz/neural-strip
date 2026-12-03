@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "date_display": "December 3, 2026",
+      "headline": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+      "setup": "WIFE: Did you email me the company passwords?",
+      "punchline": "HUSBAND: Yes. I wanted to make sure you had them.\nWIFE: Well, someone else wanted them too. They were very polite about it.",
+      "caption": "Backup plans are harder to evaluate when they live in the same house.",
+      "source_url": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A cramped kitchen late at night. A man in a rumpled sweater sits at a kitchen island with an open laptop, rubbing his temples, while a woman in a bathrobe stands by the refrigerator holding a phone at arm's length and frowning at it. On the counter beside the man sits a closed notebook and a mug of cold coffee. Warm light from a single pendant lamp falls over both of them, and a row of blank sticky notes is stuck to the side of the fridge.",
+      "image": "/images/2026-12-03.jpg",
+      "image_url": "/images/2026-12-03.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-02",
       "date": "2026-12-02",
       "date_display": "December 2, 2026",
