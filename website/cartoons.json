@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "date_display": "December 4, 2026",
+      "headline": "HPE Hybrid Cloud biz burns through quarterly AI budget in a month",
+      "setup": "Finance wants to know where the AI budget went.",
+      "punchline": "Mostly it went to the AI writing the summary of where the AI budget went.",
+      "caption": "The quarterly AI budget was gone by the end of the first month. The summary of the spending was generated quickly.",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A bland corporate conference room with a long glass table and a window showing a gray office park. A middle-aged finance manager in a cardigan stands at the head of the table holding a printed bar chart, its single bar hitting the top of the axis, with a look of mild dread. Seated at the table is a junior employee in a button-down shirt, laptop open, a half-finished coffee beside them, and a stack of printed emails in front of them. A wall clock above the door reads just past noon.",
+      "image": "/images/2026-12-04.jpg",
+      "image_url": "/images/2026-12-04.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-03",
       "date": "2026-12-03",
       "date_display": "December 3, 2026",
