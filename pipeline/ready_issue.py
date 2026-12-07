@@ -3,7 +3,7 @@
 Body of the morning "Cartoon ready for YYYY-MM-DD" issue, and the reader for it.
 
 The issue shows the joke and the image prompt for a person, and carries the
-complete pending_post.json in a collapsed block so publish_manual.py --date can
+complete pending_post.json in a collapsed block so publish.html (or publish_manual.py --date) can
 rebuild a full cartoons.json entry from the issue alone (daily-output only keeps
 the latest day).
 
@@ -41,16 +41,15 @@ def render(p: dict, run_url: str = "") -> str:
         "",
         f"Source: {p.get('source_url', '')}",
         "",
-        "Then save the image from Ideogram to Downloads and run `python publish_manual.py`"
-        " (for an earlier day: `python publish_manual.py --date "
-        f"{p.get('cartoon_date', 'YYYY-MM-DD')}`). It publishes, checks the live site and"
-        " closes this issue.",
+        "Then open publish.html, fetch the joke (for an earlier day: fetch the joke for "
+        f"{p.get('cartoon_date', 'YYYY-MM-DD')}), drop the image and publish. It checks the live"
+        " site and closes this issue. Fallback: `python publish_manual.py`.",
         "",
     ]
     if run_url:
         lines += [f"Run: {run_url}", ""]
     lines += [
-        "<details><summary>pending_post.json (read by publish_manual.py)</summary>",
+        "<details><summary>pending_post.json (read by publish.html and publish_manual.py)</summary>",
         "",
         MARKER,
         FENCE + "json",

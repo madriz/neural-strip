@@ -21,7 +21,7 @@ pending_post.json on the daily-output branch + a "Cartoon ready" GitHub issue
 Ideogram free web tier, by hand (best of four)
       |
       v
-publish_manual.py, by hand (one commit: image + cartoons.json on main, then checks the live site)
+publish.html (local page), by hand: one commit with image + cartoons.json, then it checks the live site
       |
       v
 neuralstrip.com (GitHub Pages rebuilds automatically)
@@ -32,7 +32,7 @@ neuralstrip.com (GitHub Pages rebuilds automatically)
 3. A brand safety filter scans the generated copy for profanity, hate speech, violence, sexual content, and partisan political content. Flagged drafts are regenerated (up to three attempts).
 4. The JSON is committed to the `daily-output` branch, and the workflow opens a GitHub issue titled "Cartoon ready for YYYY-MM-DD" with the image prompt in a copyable block.
 5. The image prompt goes into Ideogram's free web tier by hand. The best of the four results is downloaded.
-6. `python publish_manual.py` reads the joke, takes the downloaded image, resizes it to 1024x1024, and commits it to `website/images/` together with the entry in `website/cartoons.json` on `main`, in one commit. It then waits for the GitHub Pages deploy and checks the live site.
+6. A local publish page (`website/publish.html`, gitignored because it holds a GitHub token) reads the joke, takes the dropped image, resizes it to 1024x1024 in the browser, and commits it to `website/images/` together with the entry in `website/cartoons.json` on `main`, in one commit. It then watches the GitHub Pages deploy and checks the live site. `python publish_manual.py` does the same from the command line.
 7. Instagram distribution is still manual, pending Meta API approval.
 
 ### Full automation
@@ -77,7 +77,7 @@ Create a Meta Developer App, add the Instagram Graph API product, and generate a
 
 ### 4. Publishing by hand
 
-`python publish_manual.py` (needs git, the GitHub CLI logged in, and `pip install pillow`). Run it with `--help` for the options. No token is stored in the repo.
+The daily tool is a local page, `website/publish.html`. It is gitignored and not in the repo because it holds a GitHub token (classic, `repo` scope). The command-line fallback, `python publish_manual.py`, needs git, the GitHub CLI logged in, and `pip install pillow`; run it with `--help` for the options.
 
 ### 5. Push to main
 

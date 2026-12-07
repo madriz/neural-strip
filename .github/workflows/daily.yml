@@ -34,7 +34,7 @@ jobs:
       INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
       INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
       # Two-step mode since 2026-11-18: no Ideogram API call, image made by hand on the
-      # free web tier and published with publish_manual.py. To go back to full automation, set
+      # free web tier and published with publish.html (fallback publish_manual.py). To go back to full automation, set
       # this to 'true' AND remove "false &&" from the publish job's if (or revert the commit).
       IDEOGRAM_ENABLED: 'false'
       IDEOGRAM_API_KEY: ${{ secrets.IDEOGRAM_API_KEY }}
@@ -107,7 +107,7 @@ jobs:
         run: |
           DATE=$(python -c "import json; p = json.load(open('pipeline/pending_post.json', encoding='utf-8')); print(p.get('cartoon_date') or p['generated_at'][:10])")
           # Body built by pipeline/ready_issue.py: the joke and prompt, plus angle, scene,
-          # caption and the full pending_post.json, so publish_manual.py --date can
+          # caption and the full pending_post.json, so publish.html or publish_manual.py --date can
           # rebuild a complete entry from the issue.
           python pipeline/ready_issue.py pipeline/pending_post.json "$RUN_URL" > ready.md
           TITLE="Cartoon ready for ${DATE}"
@@ -120,7 +120,7 @@ jobs:
             gh issue create --repo "$REPO" --title "$TITLE" --body-file ready.md
           fi
 
-  # Disabled since 2026-11-18 (two-step mode): publishing is done by hand with publish_manual.py.
+  # Disabled since 2026-11-18 (two-step mode): publishing is done by hand with publish.html (fallback publish_manual.py).
   # Remove "false &&" to re-enable automatic publishing (needs IDEOGRAM_ENABLED: 'true' too).
   publish:
     name: Publish cartoon to main
