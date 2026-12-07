@@ -64,7 +64,7 @@ def render(p: dict, run_url: str = "") -> str:
 
 def extract(text: str):
     """The pending_post dict in an issue body or comment, or None."""
-    m = _BLOCK.search(text or "")
+    m = _BLOCK.search((text or "").replace("\r\n", "\n"))
     return json.loads(m.group(1)) if m else None
 
 
