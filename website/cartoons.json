@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "date_display": "December 7, 2026",
+      "headline": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+      "setup": "EXECUTIVE: Our AI handles everything now.",
+      "punchline": "And if it ever stops being cheap? Doris and the team are on standby.",
+      "caption": "The fallback plan is still a person at a desk. Nobody has asked Doris how she feels about being the contingency.",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A bright, modern open-plan office. In the foreground, a sleek middle-aged executive in a dark suit stands beside a large wall-mounted display with a blank dark screen, gesturing toward it with a satisfied smile. Behind him, along the back wall, a row of old wooden desks holds three clerks, two women and one man, in cardigans, with paper ledgers open, pencils in hand, and a rotary telephone on the nearest desk. The clerks sit upright and attentive, watching the executive. A small plaque on the nearest desk reads \"BACKUP\".",
+      "image": "/images/2026-12-07.jpg",
+      "image_url": "/images/2026-12-07.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-04",
       "date": "2026-12-04",
       "date_display": "December 4, 2026",
