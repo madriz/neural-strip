@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
 
@@ -38,6 +38,75 @@ jobs:
         with:
           path: website
 
-      - name: Deploy to GitHub Pages
-        id: deployment
+      # deploy-pages sometimes looks up the artifact a fraction of a second after the
+      # upload finishes and gets "No artifacts named github-pages were found", although
+      # the artifact exists (Nov 23, Nov 25, Dec 4, Dec 7 2026). Re-running succeeds,
+      # so try up to 3 times with a short wait. Only the last attempt can fail the job.
+      - name: Deploy to GitHub Pages (attempt 1)
+        id: deploy1
+        continue-on-error: true
         uses: actions/deploy-pages@v5
+
+      - name: Wait before attempt 2
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 15
+
+      - name: Deploy to GitHub Pages (attempt 2)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before attempt 3
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 45
+
+      - name: Deploy to GitHub Pages (attempt 3)
+        id: deployment
+        if: steps.deploy2.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+  # No alert existed before Dec 7 2026, so four failed deploys went unnoticed.
+  alert:
+    name: Open issue on failure
+    needs: [deploy]
+    if: failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+      actions: read
+
+    steps:
+      - name: Open failure issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SHA: ${{ github.sha }}
+        run: |
+          DATE="$(TZ=America/Toronto date +%Y-%m-%d)"
+          ERRORS=""
+          for JOB_ID in $(gh api "repos/$REPO/actions/runs/$RUN_ID/jobs" --jq '.jobs[] | select(.conclusion == "failure") | .id'); do
+            ERRORS+=$(gh api "repos/$REPO/actions/jobs/$JOB_ID/logs" \
+              | grep -E '##\[error\]|Error:|Found [0-9]+ artifact' \
+              | sed -E 's/^[0-9-]+T[0-9:.]+Z //' | tail -n 40)
+            ERRORS+=$'\n'
+          done
+          if [ -z "${ERRORS//[[:space:]]/}" ]; then
+            ERRORS="(no error lines found, see the run log)"
+          fi
+          {
+            echo "Run: $RUN_URL"
+            echo "Commit: $SHA"
+            echo
+            echo "The site still shows the last successful deploy. All 3 deploy attempts failed."
+            echo "Re-run the failed job from the run page, or: gh workflow run pages.yml"
+            echo
+            echo "Error lines:"
+            echo '```'
+            echo "$ERRORS"
+            echo '```'
+          } > body.md
+          gh issue create --repo "$REPO" --title "Website deploy failed $DATE" --body-file body.md
