@@ -11,9 +11,12 @@ permissions:
   pages: write
   id-token: write
 
+# A new push waits for a running deploy instead of cancelling it (Dec 7 2026).
+# Cancelling was not the cause of the "No artifacts" failures (see the retry below),
+# but a deploy in flight should finish.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:

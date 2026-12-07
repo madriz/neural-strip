@@ -34,7 +34,7 @@ jobs:
       INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
       INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
       # Two-step mode since 2026-11-18: no Ideogram API call, image made by hand on the
-      # free web tier and published with publish.html. To go back to full automation, set
+      # free web tier and published with publish_manual.py. To go back to full automation, set
       # this to 'true' AND remove "false &&" from the publish job's if (or revert the commit).
       IDEOGRAM_ENABLED: 'false'
       IDEOGRAM_API_KEY: ${{ secrets.IDEOGRAM_API_KEY }}
@@ -120,7 +120,7 @@ jobs:
             gh issue create --repo "$REPO" --title "$TITLE" --body-file ready.md
           fi
 
-  # Disabled since 2026-11-18 (two-step mode): publishing is done by hand with publish.html.
+  # Disabled since 2026-11-18 (two-step mode): publishing is done by hand with publish_manual.py.
   # Remove "false &&" to re-enable automatic publishing (needs IDEOGRAM_ENABLED: 'true' too).
   publish:
     name: Publish cartoon to main
@@ -215,10 +215,14 @@ jobs:
           BACKFILL_DATE: ${{ inputs.date }}
         run: |
           DATE="${BACKFILL_DATE:-$(date -u +%Y-%m-%d)}"
+          # Job logs are fetched with curl: the runner's gh refuses to print them
+          # ("the response contains terminal escape sequences"), which would leave
+          # the error lines empty (found Dec 7 2026 in pages.yml's alert).
           ERRORS=""
           for JOB_ID in $(gh api "repos/$REPO/actions/runs/$RUN_ID/jobs" --jq '.jobs[] | select(.conclusion == "failure") | .id'); do
-            ERRORS+=$(gh api "repos/$REPO/actions/jobs/$JOB_ID/logs" \
-              | grep -E 'ERROR|##\[error\]|Traceback|Error:|Bad reply|Raw reply' \
+            ERRORS+=$(curl -sSL -H "Authorization: Bearer $GH_TOKEN" \
+                "https://api.github.com/repos/$REPO/actions/jobs/$JOB_ID/logs" \
+              | grep -aE 'ERROR|##\[error\]|Traceback|Error:|Bad reply|Raw reply' \
               | sed -E 's/^[0-9-]+T[0-9:.]+Z //' | tail -n 40)
             ERRORS+=$'\n'
           done

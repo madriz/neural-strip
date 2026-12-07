@@ -21,7 +21,7 @@ pending_post.json on the daily-output branch + a "Cartoon ready" GitHub issue
 Ideogram free web tier, by hand (best of four)
       |
       v
-publish.html, by hand (uploads the image, updates cartoons.json on main)
+publish_manual.py, by hand (one commit: image + cartoons.json on main, then checks the live site)
       |
       v
 neuralstrip.com (GitHub Pages rebuilds automatically)
@@ -32,7 +32,7 @@ neuralstrip.com (GitHub Pages rebuilds automatically)
 3. A brand safety filter scans the generated copy for profanity, hate speech, violence, sexual content, and partisan political content. Flagged drafts are regenerated (up to three attempts).
 4. The JSON is committed to the `daily-output` branch, and the workflow opens a GitHub issue titled "Cartoon ready for YYYY-MM-DD" with the image prompt in a copyable block.
 5. The image prompt goes into Ideogram's free web tier by hand. The best of the four results is downloaded.
-6. A local publish page (`website/publish.html`, gitignored) fetches the joke, uploads the image to `website/images/` and inserts the entry into `website/cartoons.json` on `main`. GitHub Pages rebuilds the site automatically.
+6. `python publish_manual.py` reads the joke, takes the downloaded image, resizes it to 1024x1024, and commits it to `website/images/` together with the entry in `website/cartoons.json` on `main`, in one commit. It then waits for the GitHub Pages deploy and checks the live site.
 7. Instagram distribution is still manual, pending Meta API approval.
 
 ### Full automation
@@ -75,9 +75,9 @@ gh secret set INSTAGRAM_USER_ID       # Your Instagram numeric user ID (or "plac
 
 Create a Meta Developer App, add the Instagram Graph API product, and generate a long-lived access token. Set the `INSTAGRAM_ACCESS_TOKEN` and `INSTAGRAM_USER_ID` secrets with real values. If you skip this step, the pipeline still works. Cartoons just won't post to Instagram.
 
-### 4. Create publish.html
+### 4. Publishing by hand
 
-Copy `website/publish.html.example` (if provided) or create your own local publish tool. This file must contain your GitHub Personal Access Token and is excluded from git via `.gitignore`. See the [operations manual](https://neuralstrip.com/how-it-works.html) for the full publish workflow.
+`python publish_manual.py` (needs git, the GitHub CLI logged in, and `pip install pillow`). Run it with `--help` for the options. No token is stored in the repo.
 
 ### 5. Push to main
 

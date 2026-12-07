@@ -17,7 +17,7 @@ Environment:
     ANTHROPIC_API_KEY   — required
     IDEOGRAM_ENABLED    — "true" to generate the image via the Ideogram API. Default off
                           since 2026-11-18: images are made by hand on Ideogram's free web
-                          tier and published with website/publish.html.
+                          tier and published with publish_manual.py.
     IDEOGRAM_API_KEY    — used only when IDEOGRAM_ENABLED is true
 """
 

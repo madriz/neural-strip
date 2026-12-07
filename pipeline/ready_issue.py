@@ -44,7 +44,7 @@ def render(p: dict, run_url: str = "") -> str:
         "Then save the image from Ideogram to Downloads and run `python publish_manual.py`"
         " (for an earlier day: `python publish_manual.py --date "
         f"{p.get('cartoon_date', 'YYYY-MM-DD')}`). It publishes, checks the live site and"
-        " closes this issue. publish.html still works as a fallback.",
+        " closes this issue.",
         "",
     ]
     if run_url:
