@@ -106,31 +106,10 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           DATE=$(python -c "import json; p = json.load(open('pipeline/pending_post.json', encoding='utf-8')); print(p.get('cartoon_date') or p['generated_at'][:10])")
-          python - <<'PY'
-          import json, os
-          p = json.load(open("pipeline/pending_post.json", encoding="utf-8"))
-          fence = "````"  # four backticks, so a stray ``` in the prompt cannot break the block
-          lines = [
-              f"**Headline:** {p.get('headline', '')}",
-              "",
-              f"**Setup:** {p.get('setup', '')}",
-              "",
-              f"**Punchline:** {p.get('punchline', '')}",
-              "",
-              "**Image prompt** (Ideogram free tier: style Illustration, aspect 1:1):",
-              "",
-              fence,
-              p.get("image_prompt", ""),
-              fence,
-              "",
-              f"Source: {p.get('source_url', '')}",
-              "",
-              "Then open publish.html, fetch the joke, drop the image, publish, and close this issue.",
-              "",
-              f"Run: {os.environ['RUN_URL']}",
-          ]
-          open("ready.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
-          PY
+          # Body built by pipeline/ready_issue.py: the joke and prompt, plus angle, scene,
+          # caption and the full pending_post.json, so publish_manual.py --date can
+          # rebuild a complete entry from the issue.
+          python pipeline/ready_issue.py pipeline/pending_post.json "$RUN_URL" > ready.md
           TITLE="Cartoon ready for ${DATE}"
           EXISTING=$(gh issue list --repo "$REPO" --state open --search "\"${TITLE}\" in:title" --json number,title \
             --jq ".[] | select(.title == \"${TITLE}\") | .number" | head -n 1)
