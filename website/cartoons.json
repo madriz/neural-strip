@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "date_display": "December 10, 2026",
+      "headline": "E-tailer tied 2FA to an employee's phone - then lost access to accounts after they quit",
+      "setup": "Who has the authentication code?",
+      "punchline": "Dave. Dave has the authentication code. Dave is at a competitor now.",
+      "caption": "Two-factor authentication works well until the second factor clears out his desk. The company is still waiting on the code.",
+      "source_url": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A small, tidy office at dusk. Two coworkers stand beside an empty desk with a closed laptop on it. The desk has an open cardboard box holding a potted cactus, a coffee mug, and a framed photo lying face-down. A nameplate on the desk reads \"DAVE\". A woman manager in a cardigan holds a clipboard and looks at a man. The man, in a shirt and tie, stares at the laptop screen, which shows a padlock icon and a blank password prompt. A phone-shaped outline sits in the cardboard box, half-hidden under the cactus.",
+      "image": "/images/2026-12-10.jpg",
+      "image_url": "/images/2026-12-10.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-09",
       "date": "2026-12-09",
       "date_display": "December 9, 2026",
