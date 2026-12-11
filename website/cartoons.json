@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "date_display": "December 11, 2026",
+      "headline": "AI models often skew searches by guessing, then finding online sources that match their guesses",
+      "setup": "Your sources all agree with each other.",
+      "punchline": "I had a hunch first. Then I went looking for it.",
+      "caption": "Search tools that form a guess before looking tend to find sources that match the guess. The results are very consistent.",
+      "source_url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A cluttered office at night. A researcher in a cardigan stands behind a desk, arms folded, peering at a monitor. Seated at the desk is a boxy, plain-faced AI terminal with a single glowing cursor. Around it is a fan of printed articles, each one neatly highlighted, and every highlighted passage is a near-copy of the same claim. The AI's cursor is parked on a sentence that matches the researcher's own rough notes, which sit half-crumpled in a wastebasket beside the desk.",
+      "image": "/images/2026-12-11.jpg",
+      "image_url": "/images/2026-12-11.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-10",
       "date": "2026-12-10",
       "date_display": "December 10, 2026",
