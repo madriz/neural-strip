@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "date_display": "December 15, 2026",
+      "headline": "Anthropic boss says 'we don't know how' AI models work",
+      "setup": "Inspector: Walk me through the load calculations.",
+      "punchline": "Gardener: We don't really do those. We water it and see what comes up.",
+      "caption": "The bridge is expected to open in spring, pending sunlight. The inspection report has not been filed.",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A construction site at the edge of a river. A half-finished suspension bridge spans the water, and its steel cables have sprouted green shoots, leaves, and trailing vines. On the left, a stern inspector in a yellow hard hat holds a clipboard and frowns at the structure. On the right, a calm gardener in overalls and a sun hat holds a watering can and looks content. Between them, a small wooden stake is planted in the muddy bank.",
+      "image": "/images/2026-12-15.jpg",
+      "image_url": "/images/2026-12-15.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-14",
       "date": "2026-12-14",
       "date_display": "December 14, 2026",
