@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "date_display": "December 16, 2026",
+      "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "setup": "Spokesman: \"Our outage was caused by AI-driven cyberattacks. We're still assessing the scope.\"",
+      "punchline": "Homeowner: \"And my kitchen?\"\nSpokesman: \"We don't expect a material financial impact.\"",
+      "caption": "An insurer says it does not expect a material financial impact. The policyholders are still assessing theirs.",
+      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A corporate office at night. In the background, a tall server rack sparks and smokes. A suited company spokesman, a middle-aged man with neat hair, stands behind a lectern with a microphone, one hand resting on a folder, looking calm and faintly bored. In the foreground, a homeowner in a soaked raincoat stands beside a ceiling with a water stain spreading across it, a dripping leak falling into a bucket on the floor, water pooling around his shoes. The homeowner looks exhausted and is turned toward the spokesman with his hands out.",
+      "image": "/images/2026-12-16.jpg",
+      "image_url": "/images/2026-12-16.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-15",
       "date": "2026-12-15",
       "date_display": "December 15, 2026",
