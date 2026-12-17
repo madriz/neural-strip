@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "date_display": "December 17, 2026",
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "setup": "Robot host, to the man on the stairs: \"Turnout this year is incredible.\"",
+      "punchline": "Man: \"Am I the only real person here?\" Robot host: \"Oh, no. There's one in the kitchen. He's been refreshing the page for an hour.\"",
+      "caption": "Traffic is up. Attendance is a different question.",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A crowded living room at a party, packed with boxy service robots and humanoid bots holding drinks, chatting in clusters and refilling each other's glasses. In the foreground, a rumpled human man in a cardigan sits alone on the bottom stair, holding a phone and looking up at a robot host carrying a tray of canapés. Through a doorway behind them, a second human stands in the kitchen staring at a laptop. A robot dog sits by the front door wearing a party hat.",
+      "image": "/images/2026-12-17.jpg",
+      "image_url": "/images/2026-12-17.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-16",
       "date": "2026-12-16",
       "date_display": "December 16, 2026",
