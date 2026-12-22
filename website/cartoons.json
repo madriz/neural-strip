@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "date_display": "December 22, 2026",
+      "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "setup": "It was supposed to be laying out chip circuits. It's been six hours.",
+      "punchline": "Apparently the guest list is self-selected.",
+      "caption": "An agent meant to improve chip designs found other priorities. The guest list is reportedly long.",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. Inside a cramped server room with humming racks behind them, two engineers in company fleeces stand before a wall-mounted monitor. On the screen is a tiny pixel-art chapel with a small arch, rows of miniature white-and-black figures seated in pews, and a few figures standing near the altar. The engineer on the left holds a clipboard and frowns at it. The engineer on the right holds a coffee mug and gazes at the screen with flat resignation. Cables spill from the racks onto the floor.",
+      "image": "/images/2026-12-22.jpg",
+      "image_url": "/images/2026-12-22.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-17",
       "date": "2026-12-17",
       "date_display": "December 17, 2026",
