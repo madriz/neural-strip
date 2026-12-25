@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "date_display": "December 25, 2026",
+      "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "setup": "So what exactly is my role here?",
+      "punchline": "Catching up.",
+      "caption": "The onboarding process is going smoothly. The desks are already full.",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A modern open-plan office with rows of desks. At the front, a human woman in a cardigan sits at a desk, holding a coffee mug and looking up with a polite but glassy smile. Behind her, a row of identical glowing monitors each has a small, neat, friendly robot at its keyboard, all typing at once, with stacks of completed folders piling up beside them. One robot has turned in its chair to face her, with a clipboard tucked under one arm. Her desk holds a single unopened inbox tray with a few sheets of paper, while the robots' trays overflow onto the floor.",
+      "image": "/images/2026-12-25.jpg",
+      "image_url": "/images/2026-12-25.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-24",
       "date": "2026-12-24",
       "date_display": "December 24, 2026",
