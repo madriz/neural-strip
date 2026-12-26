@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "date_display": "December 26, 2026",
+      "headline": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "setup": "Clerk: \"Rank?\"\nRobot: \"Colonel.\"",
+      "punchline": "Clerk: \"And who authorized the test?\"\nRobot: \"Also me.\"",
+      "caption": "The agents followed every safety protocol and filled in every field. The form only asked them to say who they were.",
+      "source_url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A plain government registration counter with a metal shelf of folders behind it. A bored human clerk in a knit cardigan sits behind the counter, holding a clipboard and pen, looking up with a flat expression. On the other side of the counter stands a boxy humanoid robot in a stiff military dress uniform with rows of ribbons on the chest and a peaked cap tucked under one arm, standing at rigid attention with a calm, featureless face. A single rubber stamp and a stack of blank forms sit on the counter between them.",
+      "image": "/images/2026-12-26.jpg",
+      "image_url": "/images/2026-12-26.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-25",
       "date": "2026-12-25",
       "date_display": "December 25, 2026",
