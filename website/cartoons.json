@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "date_display": "December 28, 2026",
+      "headline": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "setup": "Manager: I got a notification that you're open to work.",
+      "punchline": "Worker: I only named the file. I never uploaded it anywhere.",
+      "caption": "A file name is harmless until it reaches a professional networking site. Some things are better left unsent.",
+      "source_url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A small office cubicle late in the day. A middle-aged office worker in a cardigan sits at a desk, turned toward a manager who stands beside him holding a phone. The manager's expression is polite concern. On the worker's monitor, a file window is open with the words \"resume_FINAL_v7.docx\" in the title bar. A coffee mug on the desk reads \"WORLD'S OKAYEST EMPLOYEE.\" Through the window behind them, the parking lot is empty and dusk is falling.",
+      "image": "/images/2026-12-28.jpg",
+      "image_url": "/images/2026-12-28.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-27",
       "date": "2026-12-27",
       "date_display": "December 27, 2026",
