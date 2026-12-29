@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "date_display": "December 29, 2026",
+      "headline": "AI's gift to workers in 2027 could be more security holes to patch",
+      "setup": "Is it true the AI is coming for junior programmers?",
+      "punchline": "Not exactly. It's creating a lot of work. Somebody has to patch the holes it leaves in everything it builds.",
+      "caption": "The new jobs are real. They just involve filling in the gaps that the new tools left behind.",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A busy construction site beside a freshly built office tower of glass and steel. The tower's facade has several large jagged holes punched through it, a few still smoking. A stout, weary construction worker in a hard hat and work gloves sits on an overturned bucket, holding a trowel and a bag of patching compound. Beside him stands a young programmer in a hoodie, clutching a laptop to his chest and gazing up at the holes with a resigned expression. A crane in the background lifts a steel beam over an empty gap in the wall.",
+      "image": "/images/2026-12-29.jpg",
+      "image_url": "/images/2026-12-29.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-28",
       "date": "2026-12-28",
       "date_display": "December 28, 2026",
