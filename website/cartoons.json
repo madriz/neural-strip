@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "date_display": "January 1, 2027",
+      "headline": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "setup": "Girl, into the toy phone: \"Yes. He's still on the sofa.\"",
+      "punchline": "Dad, reading his phone: \"It's not a toy. It's a reporting system.\"",
+      "caption": "The toy phone was checking in the whole time. Nobody had asked it to.",
+      "source_url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A five-year-old girl sits cross-legged on a living room rug, holding a pink plastic toy phone to her ear and speaking into it seriously. Behind her on a sofa sits a man in a cardigan, holding a real smartphone and looking down at its screen with raised eyebrows and a tired expression. A half-eaten bowl of cereal sits on the coffee table. A stuffed toy bunny lies face down near the girl's knee. A small text notification on the man's phone screen reads \"Dad is on the sofa again.\"",
+      "image": "/images/2027-01-01.jpg",
+      "image_url": "/images/2027-01-01.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-31",
       "date": "2026-12-31",
       "date_display": "December 31, 2026",
