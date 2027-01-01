@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "date_display": "December 30, 2026",
+      "headline": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "setup": "Candidate: \"It's asking for full disk access before the test starts.\"",
+      "punchline": "Interviewer, without looking up: \"Standard for the assessment. We only read the code you write.\" Candidate: \"And the other four terabytes?\"",
+      "caption": "A coding assessment that wants everything on the hard drive before it will let you reverse a linked list. The interviewer considers this standard.",
+      "source_url": "https://news.ycombinator.com/item?id=51090202",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A young candidate sits at a kitchen table with an open laptop, looking uneasily at the screen with one hand hovering over the trackpad. In the corner of the laptop screen, a small video call window shows a composed interviewer in a blazer sitting in a tidy office, looking down at a clipboard rather than at the camera. Behind the candidate, a cardboard box sits on a chair, with the word \"TAXES\" written on its side.",
+      "image": "/images/2026-12-30.jpg",
+      "image_url": "/images/2026-12-30.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-29",
       "date": "2026-12-29",
       "date_display": "December 29, 2026",
