@@ -1,6 +1,22 @@
 {
   "cartoons": [
     {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "date_display": "December 31, 2026",
+      "headline": "How to get the AI pop-ups in your Google Docs to go away",
+      "setup": "I'd just like to write this email myself.",
+      "punchline": "Want help writing?",
+      "caption": "Turning the assistant off takes four clicks. The assistant has already offered to help with the fifth.",
+      "source_url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "image_prompt": "Single-panel cartoon, clean line art, thick black outlines, muted blue-gray pastel colors, white background, New Yorker magazine aesthetic, flat colors, no shading, no gradients, no signature. A tired office worker sits at a desk in a dim room, forehead resting in one hand. An open laptop on the desk shows a mostly blank word processor page with a cursor blinking at the top. A small pop-up box floats in the corner of the screen reading \"Want help writing?\". The worker's other hand hovers over the keyboard. A half-finished line of text sits on the first line of the page. A coffee mug sits beside the laptop, untouched.",
+      "image": "/images/2026-12-31.jpg",
+      "image_url": "/images/2026-12-31.jpg",
+      "instagram_url": "",
+      "likes": 0,
+      "dislikes": 0
+    },
+    {
       "id": "2026-12-30",
       "date": "2026-12-30",
       "date_display": "December 30, 2026",
